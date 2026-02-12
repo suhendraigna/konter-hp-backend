@@ -1,0 +1,11 @@
+<div class="container mt-4">
+<h3>Hapus Produk</h3>
+
+<p>Yakin mau hapus "{{ product.name }}"?</p>
+
+<form method="post">
+{% csrf_token %}
+<button type="submit" class="btn btn-danger">Ya, Hapus</button>
+<a href="{% url 'product_list' %}" class="btn btn-secondary">Batal</a>
+</form>
+</div>
